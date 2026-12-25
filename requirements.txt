@@ -1,0 +1,9 @@
+Retail Customer Intelligence & Business Analytics
+Python project dependencies
+
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+jupyter
